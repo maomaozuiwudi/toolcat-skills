@@ -1,0 +1,113 @@
+{
+  "name": "toolcat-skills",
+  "description": "工具猫系列产品 AI Agent 技能包 - ToolCat Skills for Hermes/OpenClaw/SkillHub",
+  "version": "1.0.0",
+  "author": "maomaozuiwudi",
+  "skills": [
+    {
+      "name": "pdfzhushou",
+      "path": "skills/pdfzhushou/SKILL.md",
+      "description": "PDF助手 - PDF文档处理与转换工具"
+    },
+    {
+      "name": "clipmate",
+      "path": "skills/clipmate/SKILL.md",
+      "description": "ClipMate - 剪贴板增强管理工具"
+    },
+    {
+      "name": "cipanqingdaofu",
+      "path": "skills/cipanqingdaofu/SKILL.md",
+      "description": "磁盘清道夫 - 磁盘空间清理优化工具"
+    },
+    {
+      "name": "fanyixiaozhushou",
+      "path": "skills/fanyixiaozhushou/SKILL.md",
+      "description": "翻译小助手 - 多语言翻译工具"
+    },
+    {
+      "name": "noteguard",
+      "path": "skills/noteguard/SKILL.md",
+      "description": "笔记守 - AI内容合规检查工具"
+    },
+    {
+      "name": "yijianzhongmingming",
+      "path": "skills/yijianzhongmingming/SKILL.md",
+      "description": "一键重命名 - 批量文件重命名工具"
+    },
+    {
+      "name": "zhaopianyinsiqingli",
+      "path": "skills/zhaopianyinsiqingli/SKILL.md",
+      "description": "照片隐私清理 - 图片隐私信息清除工具"
+    },
+    {
+      "name": "zhuomianbianqian",
+      "path": "skills/zhuomianbianqian/SKILL.md",
+      "description": "桌面便签 - 桌面便签提醒工具"
+    },
+    {
+      "name": "file-organizer",
+      "path": "skills/file-organizer/SKILL.md",
+      "description": "文件整理助手 - 文件智能分类整理工具"
+    },
+    {
+      "name": "screenshot-assistant",
+      "path": "skills/screenshot-assistant/SKILL.md",
+      "description": "截图助手 - 屏幕截图与编辑工具"
+    },
+    {
+      "name": "bifeng",
+      "path": "skills/bifeng/SKILL.md",
+      "description": "笔锋 - 小红书AI写作助手"
+    },
+    {
+      "name": "xiaohongshu-account-booster",
+      "path": "skills/xiaohongshu-account-booster/SKILL.md",
+      "description": "小红书起号助手 - 自动化账号运营与内容采集"
+    },
+    {
+      "name": "xiaohongshu-account-nurture",
+      "path": "skills/xiaohongshu-account-nurture/SKILL.md",
+      "description": "小红书养号助手 - 账号权重提升与日常维护"
+    },
+    {
+      "name": "CrossBorderCalc",
+      "path": "skills/CrossBorderCalc/SKILL.md",
+      "description": "出海算盘 - 跨境电商利润计算器"
+    },
+    {
+      "name": "ai-lexicon-search",
+      "path": "skills/ai-lexicon-search/SKILL.md",
+      "description": "AI词库 - AI相关词汇查询工具"
+    },
+    {
+      "name": "paper-search",
+      "path": "skills/paper-search/SKILL.md",
+      "description": "论文秒搜 - 多平台学术论文搜索引擎"
+    },
+    {
+      "name": "content-factory",
+      "path": "skills/content-factory/SKILL.md",
+      "description": "内容工厂 - 小红书内容批量生产工具"
+    },
+    {
+      "name": "shuxi",
+      "path": "skills/shuxi/SKILL.md",
+      "description": "舒喜 - CSV/Excel可视化数据分析工具"
+    },
+    {
+      "name": "tusu",
+      "path": "skills/tusu/SKILL.md",
+      "description": "图诉 - 批量图片处理工具"
+    },
+    {
+      "name": "redguard",
+      "path": "skills/redguard/SKILL.md",
+      "description": "RedGuard - 店铺运营监控与风险预警系统"
+    },
+    {
+      "name": "seedcopy",
+      "path": "skills/seedcopy/SKILL.md",
+      "description": "SeedCopy - 商品信息复制与批量管理工具"
+    }
+  ]
+}
