@@ -2,7 +2,7 @@
 name: clipmate
 version: 1.0.0
 description: ClipMate - 剪贴板增强管理工具
-tags: [clipboard, windows, toolcat, productivity]
+tags: [clipboard, windows, toolcat, productivity, 剪贴板, 粘贴, 复制, 管理]
 metadata:
   requires:
     - windows

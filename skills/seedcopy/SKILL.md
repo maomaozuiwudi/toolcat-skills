@@ -2,7 +2,7 @@
 name: seedcopy
 version: 1.0.0
 description: SeedCopy - 商品信息复制与批量管理工具
-tags: [ecommerce, product, batch, windows, toolcat, listing]
+tags: [ecommerce, copy, batch, windows, toolcat, 商品, 复制, 批量, 管理]
 metadata:
   requires:
     - windows

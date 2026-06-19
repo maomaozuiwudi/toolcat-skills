@@ -2,7 +2,7 @@
 name: zhuomianbianqian
 version: 1.0.0
 description: 桌面便签 - 桌面便签提醒工具
-tags: [notes, sticky-notes, windows, toolcat, productivity]
+tags: [notes, desktop, windows, toolcat, 桌面, 便签, 提醒]
 metadata:
   requires:
     - windows

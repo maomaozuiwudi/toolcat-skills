@@ -2,7 +2,7 @@
 name: bifeng
 version: 1.0.0
 description: 笔锋 - 小红书AI写作助手
-tags: [xiahongshu, writing, ai, windows, toolcat, content-creation]
+tags: [xiaohongshu, content, windows, toolcat, 小红书, 内容, 创作, 笔锋]
 metadata:
   requires:
     - windows

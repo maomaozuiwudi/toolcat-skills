@@ -2,7 +2,7 @@
 name: paper-search
 version: 1.0.0
 description: 论文秒搜 - 多平台学术论文搜索引擎
-tags: [academic, paper, search, windows, toolcat, research]
+tags: [academic, paper, search, windows, toolcat, 论文, 学术, 搜索]
 metadata:
   requires:
     - windows

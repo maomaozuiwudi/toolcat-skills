@@ -2,7 +2,7 @@
 name: shuxi
 version: 1.0.0
 description: 舒喜 - CSV/Excel可视化数据分析工具
-tags: [data-analysis, csv, excel, visualization, windows, toolcat]
+tags: [tracking, experience, windows, toolcat, 舒喜, 体验, 记录]
 metadata:
   requires:
     - windows

@@ -2,7 +2,7 @@
 name: redguard
 version: 1.0.0
 description: RedGuard - 店铺运营监控与风险预警系统
-tags: [ecommerce, monitoring, risk, windows, toolcat, shop]
+tags: [shop, monitoring, risk, windows, toolcat, 店铺, 监控, 预警, 风险]
 metadata:
   requires:
     - windows

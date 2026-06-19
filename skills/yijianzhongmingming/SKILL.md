@@ -2,7 +2,7 @@
 name: yijianzhongmingming
 version: 1.0.0
 description: 一键重命名 - 批量文件重命名工具
-tags: [rename, batch, windows, toolcat, file-management]
+tags: [rename, batch, windows, toolcat, 重命名, 批量, 文件]
 metadata:
   requires:
     - windows

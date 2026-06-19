@@ -2,7 +2,7 @@
 name: CrossBorderCalc
 version: 1.0.0
 description: 出海算盘 - 跨境电商利润计算器
-tags: [cross-border, ecommerce, calculator, windows, toolcat]
+tags: [cross-border, ecommerce, calculator, windows, toolcat, 跨境电商, 利润, 计算]
 metadata:
   requires:
     - windows

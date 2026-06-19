@@ -2,7 +2,7 @@
 name: tusu
 version: 1.0.0
 description: 图诉 - 批量图片处理工具
-tags: [image, batch, windows, toolcat, photo-editor]
+tags: [image, story, windows, toolcat, 图诉, 图片, 配图]
 metadata:
   requires:
     - windows

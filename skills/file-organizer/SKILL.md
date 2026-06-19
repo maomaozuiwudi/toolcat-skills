@@ -2,7 +2,7 @@
 name: file-organizer
 version: 1.0.0
 description: 文件整理助手 - 文件智能分类整理工具
-tags: [file-organization, automation, windows, toolcat, productivity]
+tags: [organizer, file, windows, toolcat, 文件, 整理, 分类]
 metadata:
   requires:
     - windows

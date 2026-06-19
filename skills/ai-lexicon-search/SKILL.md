@@ -2,7 +2,7 @@
 name: ai-lexicon-search
 version: 1.0.0
 description: AI词库 - AI相关词汇查询工具
-tags: [ai, lexicon, search, windows, toolcat, reference]
+tags: [ai, dictionary, search, windows, toolcat, AI, 词库, 词汇, 查询]
 metadata:
   requires:
     - windows

@@ -2,7 +2,7 @@
 name: fanyixiaozhushou
 version: 1.0.0
 description: 翻译小助手 - Windows桌面多语言翻译工具
-tags: [translate, windows, toolcat, ocr, language]
+tags: [translation, windows, toolcat, 翻译, 语言, 多语种]
 metadata:
   requires:
     - windows

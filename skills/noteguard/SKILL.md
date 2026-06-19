@@ -2,7 +2,7 @@
 name: noteguard
 version: 1.0.0
 description: 笔记守 - AI内容合规检查工具
-tags: [compliance, content-check, windows, toolcat, ai]
+tags: [notes, security, windows, toolcat, 笔记, 管理, 保护]
 metadata:
   requires:
     - windows

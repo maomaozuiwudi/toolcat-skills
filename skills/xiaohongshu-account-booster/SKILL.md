@@ -2,7 +2,7 @@
 name: xiaohongshu-account-booster
 version: 1.0.0
 description: 小红书起号助手 - 自动化账号运营与内容采集
-tags: [xiaohongshu, automation, social-media, windows, toolcat]
+tags: [xiaohongshu, automation, social-media, windows, toolcat, 小红书, 起号, 运营, 采集]
 metadata:
   requires:
     - windows

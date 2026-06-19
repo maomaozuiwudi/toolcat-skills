@@ -2,7 +2,7 @@
 name: screenshot-assistant
 version: 1.0.0
 description: 截图助手 - 屏幕截图与编辑工具
-tags: [screenshot, capture, windows, toolcat, image-editor]
+tags: [screenshot, image, windows, toolcat, 截图, 编辑, 屏幕]
 metadata:
   requires:
     - windows

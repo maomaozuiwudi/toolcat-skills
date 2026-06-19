@@ -2,7 +2,7 @@
 name: zhaopianyinsiqingli
 version: 1.0.0
 description: 照片隐私清理 - 图片隐私信息清除工具
-tags: [privacy, image, exif, windows, toolcat]
+tags: [privacy, image, windows, toolcat, 照片, 隐私, 清理, EXIF]
 metadata:
   requires:
     - windows

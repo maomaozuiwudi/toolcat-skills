@@ -2,7 +2,7 @@
 name: xiaohongshu-account-nurture
 version: 1.0.0
 description: 小红书养号助手 - 账号权重提升与日常维护
-tags: [xiaohongshu, nurture, social-media, windows, toolcat]
+tags: [xiaohongshu, social-media, windows, toolcat, 小红书, 养号, 权重, 维护]
 metadata:
   requires:
     - windows

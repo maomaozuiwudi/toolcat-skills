@@ -2,7 +2,7 @@
 name: content-factory
 version: 1.0.0
 description: 内容工厂 - 小红书内容批量生产工具
-tags: [content, xiaohongshu, batch, windows, toolcat, automation]
+tags: [content, automation, windows, toolcat, 内容, 批量, 生产]
 metadata:
   requires:
     - windows

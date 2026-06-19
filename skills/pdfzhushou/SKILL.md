@@ -2,7 +2,7 @@
 name: pdfzhushou
 version: 1.0.0
 description: PDF助手 - PDF文档处理与转换工具
-tags: [pdf, document, windows, toolcat, pdf-editor]
+tags: [pdf, document, windows, toolcat, pdf-editor, PDF, 文档, 转换, 合并, 拆分]
 metadata:
   requires:
     - windows

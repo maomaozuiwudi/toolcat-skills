@@ -2,7 +2,7 @@
 name: cipanqingdaofu
 version: 1.0.0
 description: 磁盘清道夫 - 磁盘空间清理优化工具
-tags: [disk, cleanup, windows, toolcat, utility]
+tags: [disk, cleanup, windows, toolcat, 磁盘, 清理, 空间, 优化]
 metadata:
   requires:
     - windows
